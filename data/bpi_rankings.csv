@@ -1,5 +1,5 @@
 team,bpi_rank,bpi_rating
-Abilene Christian,253,NA
+Abilene Christian,252,NA
 Air Force,296,NA
 Akron,104,NA
 Alabama,31,NA
@@ -21,33 +21,33 @@ Ball State,266,NA
 Baylor,30,12
 Bellarmine,263,NA
 Belmont,147,NA
-Bethune-Cookman,170,NA
-Binghamton,335,NA
+Bethune-Cookman,169,NA
+Binghamton,336,NA
 Boise State,81,-12
 Boston College,95,NA
 Boston University,184,NA
-Bowling Green,198,NA
+Bowling Green,197,NA
 Bradley,250,NA
 Brown,265,NA
 Bryant,301,NA
 Bucknell,315,NA
-Buffalo,199,NA
+Buffalo,198,NA
 Butler,85,NA
 Cal Poly,224,NA
 Cal State Bakersfield,235,NA
-Cal State Fullerton,156,NA
-Cal State Northridge,196,NA
-California,90,NA
+Cal State Fullerton,157,NA
+Cal State Northridge,195,NA
+California,91,NA
 California Baptist,289,NA
 Campbell,190,NA
 Canisius,361,NA
 Central Arkansas,129,NA
 Central Connecticut,314,NA
 Central Michigan,278,NA
-Charleston,133,NA
+Charleston,132,NA
 Charleston Southern,277,NA
 Charlotte,113,NA
-Chattanooga,201,NA
+Chattanooga,200,NA
 Chicago State,337,NA
 Cincinnati,32,12
 Clemson,86,NA
@@ -58,20 +58,20 @@ Colorado,76,12
 Colorado State,100,-12
 Columbia,154,NA
 Coppin State,347,NA
-Cornell,171,NA
+Cornell,170,NA
 Creighton,42,NA
 Dartmouth,231,NA
-Davidson,93,10
+Davidson,94,10
 Dayton,106,10
 DePaul,64,NA
-Delaware,162,NA
+Delaware,164,NA
 Delaware State,357,NA
 Denver,212,NA
 Detroit Mercy,348,NA
-Drake,138,NA
+Drake,137,NA
 Drexel,244,NA
 Duke,3,NA
-Duquesne,192,10
+Duquesne,203,10
 East Carolina,254,NA
 East Tennessee State,181,NA
 East Texas A&M,312,NA
@@ -85,27 +85,27 @@ Fairfield,236,NA
 Fairleigh Dickinson,279,NA
 Florida,5,NA
 Florida A&M,365,NA
-Florida Atlantic,195,NA
-Florida Gulf Coast,203,NA
+Florida Atlantic,194,NA
+Florida Gulf Coast,202,NA
 Florida International,161,NA
 Florida State,73,NA
-Fordham,127,10
+Fordham,126,10
 Fresno State,243,-12
 Furman,125,NA
 Gardner-Webb,355,NA
-George Mason,94,10
+George Mason,89,10
 George Washington,83,10
 Georgetown,98,NA
 Georgia,57,NA
 Georgia Southern,281,NA
-Georgia State,202,NA
+Georgia State,201,NA
 Georgia Tech,158,NA
 Gonzaga,25,-12
-Grambling,271,NA
+Grambling,270,NA
 Grand Canyon,46,NA
 Green Bay,232,NA
 Hampton,327,NA
-Harvard,238,NA
+Harvard,239,NA
 Hawaii,187,NA
 High Point,65,NA
 Hofstra,209,NA
@@ -118,13 +118,13 @@ Idaho,213,NA
 Idaho State,313,NA
 Illinois,2,NA
 Illinois State,103,NA
-Incarnate Word,331,NA
+Incarnate Word,330,NA
 Indiana,19,NA
 Indiana State,214,NA
 Iona,225,NA
 Iowa,33,NA
 Iowa State,14,12
-Jackson State,340,NA
+Jackson State,341,NA
 Jacksonville,272,NA
 Jacksonville State,218,NA
 James Madison,115,NA
@@ -132,17 +132,17 @@ Kansas,9,12
 Kansas City,260,NA
 Kansas State,109,12
 Kennesaw State,122,NA
-Kent State,139,NA
+Kent State,138,NA
 Kentucky,39,NA
 LSU,41,NA
-LSU New Orleans,341,NA
+LSU New Orleans,340,NA
 La Salle,240,10
-Lafayette,294,NA
+Lafayette,295,NA
 Lamar,182,NA
 Le Moyne,309,NA
-Lehigh,251,NA
+Lehigh,253,NA
 Liberty,108,NA
-Lindenwood,252,NA
+Lindenwood,251,NA
 Lipscomb,258,NA
 Little Rock,261,NA
 Long Beach State,255,NA
@@ -151,12 +151,12 @@ Longwood,227,NA
 Louisiana,245,NA
 Louisiana Tech,188,NA
 Louisville,34,NA
-Loyola Chicago,126,10
+Loyola Chicago,127,10
 Loyola Maryland,356,NA
-Loyola Marymount,177,NA
-Maine,345,NA
-Manhattan,303,NA
-Marist,284,NA
+Loyola Marymount,176,NA
+Maine,344,NA
+Manhattan,302,NA
+Marist,283,NA
 Marquette,15,NA
 Marshall,160,NA
 Maryland,71,NA
@@ -178,7 +178,7 @@ Mississippi State,50,NA
 Mississippi Valley State,358,NA
 Missouri,49,NA
 Missouri State,320,NA
-Monmouth,247,NA
+Monmouth,248,NA
 Montana,226,NA
 Montana State,101,NA
 Morehead State,287,NA
@@ -189,18 +189,18 @@ NC State,40,NA
 NJIT,353,NA
 Navy,319,NA
 Nebraska,13,NA
-Nevada,77,NA
+Nevada,78,NA
 New Hampshire,304,NA
 New Haven,349,NA
 New Mexico,75,NA
 New Mexico State,180,NA
-Niagara,344,NA
+Niagara,346,NA
 Nicholls,324,NA
 Norfolk State,343,NA
 North Alabama,329,NA
 North Carolina,53,NA
 North Carolina A&T,299,NA
-North Carolina Central,336,NA
+North Carolina Central,335,NA
 North Dakota,300,NA
 North Dakota State,259,NA
 North Florida,286,NA
@@ -212,22 +212,22 @@ Northern Illinois,179,NA
 Northern Iowa,220,NA
 Northern Kentucky,262,NA
 Northwestern,128,NA
-Northwestern State,239,NA
-Notre Dame,70,NA
+Northwestern State,238,NA
+Notre Dame,69,NA
 Oakland,282,NA
-Ohio,140,NA
+Ohio,139,NA
 Ohio State,45,NA
-Oklahoma,63,NA
+Oklahoma,62,NA
 Oklahoma State,29,12
-Old Dominion,157,NA
+Old Dominion,156,NA
 Ole Miss,20,NA
-Omaha,307,NA
-Oral Roberts,194,NA
-Oregon,78,NA
-Oregon State,92,-12
+Omaha,308,NA
+Oral Roberts,193,NA
+Oregon,77,NA
+Oregon State,93,-12
 Pacific,152,NA
 Penn State,105,NA
-Pennsylvania,141,NA
+Pennsylvania,140,NA
 Pepperdine,131,NA
 Pittsburgh,56,NA
 Portland,223,NA
@@ -235,57 +235,57 @@ Portland State,144,NA
 Prairie View A&M,333,NA
 Presbyterian,207,NA
 Princeton,159,NA
-Providence,61,NA
+Providence,60,NA
 Purdue,38,NA
-Purdue Fort Wayne,283,NA
+Purdue Fort Wayne,284,NA
 Queens University,186,NA
 Quinnipiac,310,NA
 Radford,191,NA
-Rhode Island,134,10
-Rice,193,NA
+Rhode Island,133,10
+Rice,192,NA
 Richmond,123,10
 Rider Broncs,359,NA
 Robert Morris,298,NA
 Rutgers,72,NA
 SE Louisiana,292,NA
-SIU Edwardsville,248,NA
-SMU,60,NA
-Sacramento State,246,NA
+SIU Edwardsville,246,NA
+SMU,59,NA
+Sacramento State,247,NA
 Sacred Heart,305,NA
-Saint Bonaventure,142,10
+Saint Bonaventure,141,10
 Saint Johns,22,NA
 Saint Josephs,117,10
-Saint Louis,59,10
-Saint Marys,69,NA
+Saint Louis,63,10
+Saint Marys,70,NA
 Saint Peters,328,NA
-Saint Thomas,136,NA
-Sam Houston,132,NA
-Samford,197,NA
-San Diego,163,NA
+Saint Thomas,135,NA
+Sam Houston,142,NA
+Samford,196,NA
+San Diego,162,NA
 San Diego State,47,-12
 San Francisco,145,NA
 San Jose State,172,NA
 Santa Clara,88,NA
 Seattle U,97,NA
-Seton Hall,62,NA
+Seton Hall,61,NA
 Siena,183,NA
 South Alabama,275,NA
 South Carolina,82,NA
 South Carolina State,332,NA
 South Carolina Upstate,339,NA
 South Dakota,256,NA
-South Dakota State,176,NA
+South Dakota State,175,NA
 South Florida,99,NA
-Southeast Missouri State,302,NA
+Southeast Missouri State,303,NA
 Southern,316,NA
 Southern Illinois,155,NA
 Southern Indiana,306,NA
 Southern Miss,280,NA
 Southern Utah,267,NA
-Stanford,89,NA
-Stephen F. Austin,135,NA
+Stanford,90,NA
+Stephen F. Austin,134,NA
 Stetson,288,NA
-Stonehill,308,NA
+Stonehill,307,NA
 Stony Brook,151,NA
 Syracuse,44,NA
 TCU,37,12
@@ -296,8 +296,8 @@ Tennessee State,165,NA
 Tennessee Tech,116,NA
 Texas,6,NA
 Texas A&M,35,NA
-Texas A&M-Corpus Christi,175,NA
-Texas Southern,346,NA
+Texas A&M-Corpus Christi,177,NA
+Texas Southern,345,NA
 Texas State,84,-12
 Texas Tech,16,12
 The Citadel,317,NA
@@ -306,7 +306,7 @@ Towson,166,NA
 Troy,285,NA
 Tulane,216,NA
 Tulsa,87,NA
-UAB,200,NA
+UAB,199,NA
 UAlbany,352,NA
 UC Davis,228,NA
 UC Irvine,112,NA
@@ -318,7 +318,7 @@ UCLA,11,NA
 UConn,12,NA
 UIC,114,NA
 UL Monroe,342,NA
-UMBC,330,NA
+UMBC,331,NA
 UMass Lowell,204,NA
 UNC Asheville,290,NA
 UNC Greensboro,264,NA
@@ -326,10 +326,10 @@ UNC Wilmington,111,NA
 UNLV,107,NA
 USC,27,NA
 UT Arlington,268,NA
-UT Martin,164,NA
+UT Martin,163,NA
 UT Rio Grande Valley,219,NA
 UTEP,178,NA
-UTSA,295,NA
+UTSA,294,NA
 Utah,150,12
 Utah State,26,-12
 Utah Tech,233,NA
@@ -344,8 +344,8 @@ Virginia,17,NA
 Virginia Tech,55,NA
 Wagner,318,NA
 Wake Forest,68,NA
-Washington,91,NA
-Washington State,169,-12
+Washington,92,NA
+Washington State,171,-12
 Weber State,325,NA
 West Florida Argonauts,322,NA
 West Georgia,323,NA
@@ -353,10 +353,10 @@ West Virginia,23,12
 Western Carolina,168,NA
 Western Illinois,350,NA
 Western Kentucky,120,NA
-Western Michigan,137,NA
+Western Michigan,136,NA
 Wichita State,79,NA
 William & Mary,211,NA
-Winthrop,270,NA
+Winthrop,271,NA
 Wisconsin,51,NA
 Wofford,229,NA
 Wright State,110,NA

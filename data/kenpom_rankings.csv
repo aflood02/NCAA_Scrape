@@ -71,9 +71,9 @@ kenpom_rank,team,conference,record,adjem,adjoe,adjde,adjt,luck
 218,Denver,WCC,6-9,-5.17,107.7,175,112.9,276
 341,Detroit Mercy,Horz,2-9,-17.52,99.7,310,117.2,348
 162,Drake,MVC,8-6,-0.57,106.9,191,107.5,158
-252,Drexel,CAA,7-6,-8.1,101.8,274,109.9,204
+252,Drexel,CAA,8-6,-8.1,101.8,274,109.9,204
 4,Duke,ACC,11-2,32.11,121.8,20,89.7,2
-175,Duquesne,A10,8-5,-1.86,108.3,163,110.2,209
+175,Duquesne,A10,9-5,-1.86,108.3,163,110.2,209
 261,East Carolina,Amer,5-8,-9.19,101.2,286,110.4,215
 189,East Tennessee St.,SC,10-5,-2.57,107.3,184,109.9,203
 292,East Texas A&M,Slnd,4-9,-11.54,103.8,242,115.3,328
@@ -85,17 +85,17 @@ kenpom_rank,team,conference,record,adjem,adjoe,adjde,adjt,luck
 211,Evansville,MVC,7-6,-4.72,105.9,212,110.6,229
 172,FIU,CUSA,9-4,-1.67,107.4,183,109,183
 236,Fairfield,MC,9-4,-6.81,101.7,275,108.5,174
-259,Fairleigh Dickinson,NEC,8-6,-9.18,102.4,263,111.6,245
+259,Fairleigh Dickinson,NEC,9-6,-9.18,102.4,263,111.6,245
 8,Florida,SEC,11-2,29.03,128.3,2,99.3,49
 363,Florida A&M,SWAC,0-13,-27.11,89.2,364,116.3,343
-168,Florida Atlantic,Amer,7-6,-1.28,111.2,117,112.5,267
-207,Florida Gulf Coast,ASun,6-8,-4.29,107.9,170,112.2,259
+168,Florida Atlantic,Amer,8-6,-1.28,111.2,117,112.5,267
+207,Florida Gulf Coast,ASun,7-8,-4.29,107.9,170,112.2,259
 70,Florida St.,ACC,10-4,14.36,116.8,57,102.5,82
 119,Fordham,A10,12-2,4.7,109.6,140,104.9,116
 191,Fresno St.,P12,9-5,-2.59,109.1,148,111.7,253
 129,Furman,SC,12-3,2.41,111.9,105,109.5,193
 343,Gardner Webb,BSth,4-10,-17.77,99,316,116.7,344
-97,George Mason,A10,11-2,8.24,108,166,99.7,51
+97,George Mason,A10,12-2,8.24,108,166,99.7,51
 73,George Washington,A10,12-2,13.57,114.5,79,101,64
 93,Georgetown,BE,9-5,9.1,118.3,41,109.2,186
 61,Georgia,SEC,10-3,15.15,116.4,61,101.3,71
@@ -128,7 +128,7 @@ kenpom_rank,team,conference,record,adjem,adjoe,adjde,adjt,luck
 39,Iowa,B10,9-4,19.42,122.2,16,102.8,90
 20,Iowa St.,B12,10-3,26.05,115.1,75,89.1,1
 320,Jackson St.,SWAC,2-11,-14.15,96.6,334,110.8,232
-251,Jacksonville,ASun,4-10,-8,105.6,220,113.6,289
+251,Jacksonville,ASun,5-10,-8,105.6,220,113.6,289
 203,Jacksonville St.,CUSA,8-6,-4.01,108.8,157,112.8,275
 116,James Madison,SB,10-4,5.04,111.9,103,106.9,144
 5,Kansas,B12,11-2,31.76,124.8,5,93,9
@@ -206,7 +206,7 @@ kenpom_rank,team,conference,record,adjem,adjoe,adjde,adjt,luck
 303,North Alabama,UAC,7-7,-13.06,102.1,268,115.1,320
 71,North Carolina,ACC,9-4,14.1,113.9,84,99.9,54
 294,North Carolina A&T,CAA,7-6,-11.74,101.5,280,113.3,284
-358,North Carolina Central,MEAC,3-12,-21.09,94.1,350,115.2,326
+358,North Carolina Central,MEAC,4-12,-21.09,94.1,350,115.2,326
 287,North Dakota,Sum,8-8,-11.13,103.5,250,114.6,310
 253,North Dakota St.,Sum,5-12,-8.23,111.4,112,119.7,363
 232,North Florida,ASun,9-6,-6.66,105,225,111.6,247
@@ -256,10 +256,10 @@ kenpom_rank,team,conference,record,adjem,adjoe,adjde,adjt,luck
 231,Sacramento St.,BW,3-8,-6.5,101.8,272,108.3,172
 334,Sacred Heart,MC,4-10,-16.65,104.8,228,121.4,365
 117,Saint Joseph's,A10,11-2,5.01,103.7,244,98.7,47
-76,Saint Louis,A10,9-4,13.08,117.1,54,104,99
+76,Saint Louis,A10,10-4,13.08,117.1,54,104,99
 52,Saint Mary's,WCC,11-4,16.44,121.2,24,104.7,113
 336,Saint Peter's,MC,3-9,-16.9,93.8,352,110.7,230
-118,Sam Houston St.,CUSA,7-6,4.9,109,153,104.1,103
+118,Sam Houston St.,CUSA,8-6,4.9,109,153,104.1,103
 222,Samford,SC,8-5,-5.72,109.2,146,114.9,317
 115,San Diego,WCC,10-4,5.17,109.7,138,104.5,111
 42,San Diego St.,P12,10-2,19.07,116.4,63,97.3,31
@@ -282,7 +282,7 @@ kenpom_rank,team,conference,record,adjem,adjoe,adjde,adjt,luck
 306,Southern Indiana,OVC,5-9,-13.56,97.5,325,111.1,237
 290,Southern Miss,SB,6-9,-11.53,101.9,270,113.5,287
 309,Southern Utah,BSky,3-11,-13.75,101.5,281,115.2,324
-138,St. Bonaventure,A10,9-4,1.4,108.3,162,106.9,145
+138,St. Bonaventure,A10,10-4,1.4,108.3,162,106.9,145
 15,St. John's,BE,12-2,26.6,120.6,27,94,15
 153,St. Thomas,Sum,9-8,0,112.8,96,112.8,272
 86,Stanford,ACC,10-4,11.11,109,155,97.9,37
